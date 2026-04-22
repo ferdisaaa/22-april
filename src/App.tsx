@@ -1,6 +1,6 @@
 //import LoginFrom from "./pages/LoginForm";
-
-import RegisterPage from "./pages/RegisterPage";
+import HomePage from "./pages/homepage"
+//import RegisterPage from "./pages/RegisterPage";
 
 function App(){
   return (
@@ -10,7 +10,7 @@ function App(){
   //</div>
 
   <>
-        <RegisterPage/>
+        <HomePage/>
   </>
   
   );

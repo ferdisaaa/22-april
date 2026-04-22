@@ -1,14 +1,14 @@
 import { useState } from 'react'; 
-import { Users, House, Trophy, Book } from 'lucide-react'; // Hapus 'Info'
-import {Navbar} from '../components/navlink'; // Ubah menjadi default import (tanpa kurung kurawal)
+import { Users, House, Trophy, Book } from 'lucide-react'; 
+import {Navbar} from '../components/navlink'; 
 import { SpeakerCard } from '../components/SpeakerCard'; 
 import { Collapse } from '../components/Collapse'; 
 import { Button } from '../components/Button';
-import logoinvovestkecil from './assets/LOGO 1.png';
-import logoMaskot from './assets/maskot 1.png'
-import imgelonmusk from './assets/elon-musk-.jpg'
-import imgdonald from './assets/donald-trump.jpg'
-import imglary from './assets/larry-page.jpeg'
+import logoinvovestkecil from '../assets/LOGO 1.png';
+import logoMaskot from '../assets/maskot.png';
+import imgelonmusk from '../assets/elon-musk-.jpg';
+import imgdonald from '../assets/donald-trump.jpg';
+import imglary from '../assets/larry-page.jpeg';
 
 
 // 1. Data Mocking (Simulasi data dari API/Database) 
